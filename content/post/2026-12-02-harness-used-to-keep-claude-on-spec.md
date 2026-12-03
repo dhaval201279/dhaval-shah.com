@@ -10,10 +10,10 @@ categories:
 tags:
   - AI-Augmented-SE
   - AI-AGENTS
-thumbnail: "images/wp-content/uploads/2026/11/api-security-models-1.png"
+thumbnail: "images/wp-content/uploads/2026/12/se-with-ai-harness.png"
 ---
 
-[![](https://www.dhaval-shah.com/images/wp-content/uploads/2026/11/api-security-models-1.png)](https://www.dhaval-shah.com/images/wp-content/uploads/2026/11/api-security-models-1.png)
+[![](https://www.dhaval-shah.com/images/wp-content/uploads/2026/12/se-with-ai-harness.png)](https://www.dhaval-shah.com/images/wp-content/uploads/2026/12/se-with-ai-harness.png)
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 **_A practical harness for keeping Claude Code honest - built from skill packs, file locks and failed builds._**
