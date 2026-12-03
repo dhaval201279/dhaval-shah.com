@@ -28,7 +28,6 @@ This is the core tension with AI coding agents in 2026. They're genuinely useful
 The fix isn't a better prompt. It's a harness: a set of automated checks that make bad outcomes impossible rather than discouraged. This post is the story of building that harness - what worked, what failed, and what I'd do differently.
 
 If you're a developer, you'll find concrete scripts and prompts you can steal. If you're not, the core lesson applies to any AI workflow: 
-> instructions are advice; checks are enforcement.
 
 # Background
 [Claude Code](https://claude.com/product/claude-code) is [Anthropic's](https://www.anthropic.com/) command-line coding agent. You point it at a repository, give it a task, and it reads files, writes code, runs tests, and commits changes—all through natural language.
